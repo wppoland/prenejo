@@ -3,7 +3,7 @@
  * Plugin Name:       Prenejo - Local Pickup for WooCommerce
  * Plugin URI:        https://plogins.com/prenejo/
  * Description:        Let customers choose a pickup location and time slot at checkout.
- * Version:           1.1.7
+ * Version:           1.1.8
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -25,7 +25,7 @@ namespace Pickup;
 
 defined('ABSPATH') || exit;
 
-const VERSION     = '1.1.7';
+const VERSION     = '1.1.8';
 const PLUGIN_FILE = __FILE__;
 
 define('PICKUP_DIR', plugin_dir_path(__FILE__));
@@ -40,11 +40,12 @@ register_activation_hook(__FILE__, static function (): void {
     Activator::activate();
 });
 
-// HPOS + cart/checkout blocks compatibility.
+// HPOS compatible. The picker and its validation use classic checkout hooks only,
+// so the Cart/Checkout blocks are declared incompatible and WooCommerce warns the merchant.
 add_action('before_woocommerce_init', static function (): void {
     if (class_exists(\Automattic\WooCommerce\Utilities\FeaturesUtil::class)) {
         \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, true);
-        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('cart_checkout_blocks', __FILE__, true);
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('cart_checkout_blocks', __FILE__, false);
     }
 });
 

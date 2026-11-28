@@ -119,6 +119,7 @@
 
 /* The confirmation line is reserved-height so the stamp never causes CLS. */
 .pickup-fields__claim {
+	clear: both; /* the date and time rows above are floated (form-row-first/last) */
 	display: flex;
 	align-items: center;
 	gap: 1.1rem;
