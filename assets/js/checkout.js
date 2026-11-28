@@ -119,8 +119,11 @@
 
 		var blocked = cfg.blockedDates || [];
 		if ( blocked.indexOf( date ) !== -1 ) {
-			resetSlots( slotEl, statusEl, i18n.blockedDate || i18n.noSlots || '' );
+			var blockedMessage = i18n.blockedDate || i18n.noSlots || '';
+			resetSlots( slotEl, statusEl, blockedMessage );
+			// The select placeholder truncates long text; the status line shows it in full.
 			if ( statusEl ) {
+				statusEl.textContent = blockedMessage;
 				statusEl.classList.add( 'is-error' );
 			}
 			return;

@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,9 +27,9 @@ Everything is stored as order meta, so there is no custom database table to
 maintain. The checkout fields only appear when Local Pickup is selected; for
 every other shipping method they stay hidden and are never required.
 
-The picker lives on the classic checkout. With the block-based Cart and Checkout
-the plugin declares compatibility and saved pickup details still show on the order,
-emails and account pages, but the in-checkout field UI is the classic one.
+The picker needs the classic checkout (the [woocommerce_checkout] shortcode). The
+Checkout block shows no picker and validates nothing, so Prenejo declares itself
+incompatible with the Cart and Checkout blocks and WooCommerce warns about it.
 
 Source code and bug reports: [github.com/wppoland/prenejo](https://github.com/wppoland/prenejo)
 
@@ -53,7 +53,7 @@ Source code and bug reports: [github.com/wppoland/prenejo](https://github.com/wp
 * Uses your store timezone and WordPress date format when showing the date.
 * No custom tables and no calls to outside services.
 * Ships with a POT file for translation and removes its settings on uninstall.
-* Declares HPOS compatibility and works alongside the Cart and Checkout blocks.
+* Declares HPOS compatibility. Needs the classic checkout: declared incompatible with the Cart and Checkout blocks.
 
 == Prenejo Pro ==
 
@@ -139,6 +139,11 @@ their own. No data leaves your site.
 Prenejo is fully translatable and ships the `prenejo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.8 =
+* Declares the Cart and Checkout blocks incompatible: the picker and its checks run on the classic checkout only, and the Checkout block took orders with no pickup time.
+* Checkout: the Reserved line no longer overlaps the Pickup time field in a narrow column.
+* Checkout: a blocked date now shows its full message under the time field instead of a cut-off placeholder.
 
 = 1.1.7 =
 * Plugins list shows a shortcut to the settings screen.
