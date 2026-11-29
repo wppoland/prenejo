@@ -22,23 +22,23 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Per-location capacity', 'desc' => 'Override the global per-slot limit for individual pickup locations.'],
-            'pl' => ['title' => 'Pojemność per lokalizacja', 'desc' => 'Nadpisz globalny limit slotów dla wybranych punktów odbioru.'],
+            'pl' => ['title' => 'Limit dla punktu odbioru', 'desc' => 'Nadpisz globalny limit odbiorów w jednym terminie dla wybranych punktów odbioru.'],
         ],
         [
             'en' => ['title' => 'Blackout dates', 'desc' => 'Block holidays and one-off closures so slots are never offered.'],
-            'pl' => ['title' => 'Dni wyłączone', 'desc' => 'Blokuj święta i jednorazowe zamknięcia, aby sloty nie były oferowane.'],
+            'pl' => ['title' => 'Dni wyłączone', 'desc' => 'Zablokuj święta i jednorazowe zamknięcia, żeby w te dni nie oferować terminów odbioru.'],
         ],
         [
-            'en' => ['title' => 'Slot blackouts', 'desc' => 'Disable specific time windows on a date, optionally for one location only (shipped).'],
-            'pl' => ['title' => 'Blackouty slotów', 'desc' => 'Wyłącz konkretne przedziały czasowe w wybranym dniu lub dla jednej lokalizacji (wdrożone).'],
+            'en' => ['title' => 'Slot blackouts', 'desc' => 'Disable specific time windows on a date, optionally for one location only.'],
+            'pl' => ['title' => 'Blokada przedziałów czasowych', 'desc' => 'Wyłącz wybrane przedziały czasowe w danym dniu, we wszystkich punktach odbioru albo tylko w jednym.'],
         ],
         [
-            'en' => ['title' => 'Per-slot pricing', 'desc' => 'Charge a fee or offer a discount for specific pickup slots (shipped).'],
-            'pl' => ['title' => 'Cena za slot', 'desc' => 'Nalicz opłatę lub rabat za wybrane terminy odbioru (wdrożone).'],
+            'en' => ['title' => 'Per-slot pricing', 'desc' => 'Charge a fee or offer a discount for specific pickup slots.'],
+            'pl' => ['title' => 'Cena terminu odbioru', 'desc' => 'Nalicz opłatę lub rabat za wybrane terminy odbioru.'],
         ],
         [
-            'en' => ['title' => 'Calendar export', 'desc' => 'Download booked pickups as an iCalendar (.ics) file per location (shipped).'],
-            'pl' => ['title' => 'Eksport do kalendarza', 'desc' => 'Pobierz zarezerwowane odbiory jako plik iCalendar (.ics) per lokalizacja (wdrożone).'],
+            'en' => ['title' => 'Calendar export', 'desc' => 'Download booked pickups as an iCalendar (.ics) file per location.'],
+            'pl' => ['title' => 'Eksport do kalendarza', 'desc' => 'Pobierz zarezerwowane odbiory jako plik iCalendar (.ics), osobno dla każdego punktu odbioru.'],
         ],
     ],
 ];
