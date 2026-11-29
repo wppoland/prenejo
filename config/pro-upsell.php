@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Per-location capacity, blackouts, slot pricing and calendar export ship in the 0.4.0 release.',
-        'pl' => 'Pojemność per lokalizacja, blackouty, ceny za slot i eksport do kalendarza są dostępne w wydaniu 0.4.0.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Per-location capacity', 'desc' => 'Override the global per-slot limit for individual pickup locations.'],
