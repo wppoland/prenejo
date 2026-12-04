@@ -138,6 +138,12 @@ their own. No data leaves your site.
 
 Prenejo is fully translatable and ships the `prenejo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Prenejo stores its settings in the pickup_settings option and the chosen pickup location, date and time slot on each order, and keeps the shopper's current choice in the WooCommerce session during checkout; it sets no cookies of its own and sends no data off-site.
+
+Full details: [plogins.com/prenejo/privacy/](https://plogins.com/prenejo/privacy/)
+
 == Changelog ==
 
 = 1.1.10 =

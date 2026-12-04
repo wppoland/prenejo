@@ -36,6 +36,7 @@ final class Settings implements HasHooks
     public function registerHooks(): void
     {
         add_action('admin_menu', [$this, 'addMenuPage']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         add_filter('plugin_action_links_' . plugin_basename(\Pickup\PLUGIN_FILE), [$this, 'actionLinks']);
         add_action('admin_post_pickup_save_settings', [$this, 'handleSave']);
         add_action('admin_enqueue_scripts', [$this, 'enqueueAssets']);
@@ -452,5 +453,24 @@ final class Settings implements HasHooks
         $value = trim($value);
 
         return preg_match('/^([01]\d|2[0-3]):[0-5]\d$/', $value) ? $value : '';
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Prenejo - Local Pickup for WooCommerce',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'prenejo'),
+                '<a href="https://plogins.com/prenejo/privacy/">plogins.com/prenejo/privacy/</a>',
+            ))),
+        );
     }
 }

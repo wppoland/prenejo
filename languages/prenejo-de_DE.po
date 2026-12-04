@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pickup - Local Pickup Scheduling for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prenejo\n"
-"POT-Creation-Date: 2026-10-05T11:15:19+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:52+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:47+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -29,8 +29,7 @@ msgstr "https://plogins.com/prenejo/"
 #. Description of the plugin
 #: prenejo.php
 msgid "Let customers choose a pickup location and time slot at checkout."
-msgstr ""
-"Lass Kunden an der Kasse einen Abholort und ein Zeitfenster auswählen."
+msgstr "Lass Kunden an der Kasse einen Abholort und ein Zeitfenster auswählen."
 
 #. Author of the plugin
 #: prenejo.php
@@ -123,8 +122,8 @@ msgid ""
 "length and capacity below."
 msgstr ""
 "Wenn eine Bestellung die lokale Abholung von WooCommerce nutzt, wählen "
-"Käufer beim Bezahlvorgang einen Ort und ein Zeitfenster aus. Definiere unten"
-" deine Standorte, wöchentlichen Öffnungszeiten, Slotlänge und Kapazität."
+"Käufer beim Bezahlvorgang einen Ort und ein Zeitfenster aus. Definiere unten "
+"deine Standorte, wöchentlichen Öffnungszeiten, Slotlänge und Kapazität."
 
 #: src/Admin/Settings.php:119
 msgid "General"
@@ -137,9 +136,8 @@ msgid ""
 "or looser timing."
 msgstr ""
 "Die Buchungsregeln legen fest, welche Zeitfenster Kunden auswählen können. "
-"Die Standardeinstellungen funktionieren für die meisten Geschäfte. Passe sie"
-" nur an, wenn dein Abholschalter ein engeres oder lockereres Timing "
-"benötigt."
+"Die Standardeinstellungen funktionieren für die meisten Geschäfte. Passe sie "
+"nur an, wenn dein Abholschalter ein engeres oder lockereres Timing benötigt."
 
 #: src/Admin/Settings.php:127
 msgid "Enable pickup scheduling"
@@ -337,8 +335,7 @@ msgstr "Wähle ein Datum aus, um die verfügbaren Zeiten anzuzeigen."
 
 #: src/Service/CheckoutFields.php:111
 msgid "No times available on this date. Please choose another."
-msgstr ""
-"Für dieses Datum sind keine Zeiten verfügbar. Bitte wähle eine andere."
+msgstr "Für dieses Datum sind keine Zeiten verfügbar. Bitte wähle eine andere."
 
 #: src/Service/CheckoutFields.php:112
 msgid "This date is not available for pickup. Please choose another."
@@ -414,8 +411,7 @@ msgstr "Bitte wähle ein Abholdatum und eine Abholzeit."
 
 #: src/Service/CheckoutFields.php:275
 msgid "That pickup time is no longer available. Please pick another."
-msgstr ""
-"Diese Abholzeit ist nicht mehr verfügbar. Bitte wähle ein anderes aus."
+msgstr "Diese Abholzeit ist nicht mehr verfügbar. Bitte wähle ein anderes aus."
 
 #: src/Service/CheckoutFields.php:433 src/Service/CheckoutFields.php:440
 msgid "Pickup slot"
@@ -449,6 +445,12 @@ msgstr "Wann"
 msgid "Main store"
 msgstr "Hauptgeschäft"
 
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:471
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
+
 #~ msgid "Wkrótce"
 #~ msgstr "Demnächst"
 
@@ -468,11 +470,11 @@ msgstr "Hauptgeschäft"
 #~ msgstr "https://plogins.com/"
 
 #~ msgid ""
-#~ "Pickup - Local Pickup Scheduling for WooCommerce requires WooCommerce to be "
-#~ "active."
+#~ "Pickup - Local Pickup Scheduling for WooCommerce requires WooCommerce to "
+#~ "be active."
 #~ msgstr ""
-#~ "Abholung, Für die lokale Abholplanung für WooCommerce muss WooCommerce aktiv"
-#~ " sein."
+#~ "Abholung, Für die lokale Abholplanung für WooCommerce muss WooCommerce "
+#~ "aktiv sein."
 
 #, php-format
 #~ msgid "od %d zł/rok"
