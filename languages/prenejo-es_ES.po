@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pickup - Local Pickup Scheduling for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prenejo\n"
-"POT-Creation-Date: 2026-10-05T11:15:19+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:52+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:47+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -168,8 +168,8 @@ msgid ""
 "How far apart pickup times are offered. 30 gives slots at 09:00, 09:30, "
 "10:00 and so on."
 msgstr ""
-"¿Con qué distancia se ofrecen los horarios de recogida? 30 ofrece espacios a"
-" las 09:00, 09:30, 10:00 y así sucesivamente."
+"¿Con qué distancia se ofrecen los horarios de recogida? 30 ofrece espacios a "
+"las 09:00, 09:30, 10:00 y así sucesivamente."
 
 #: src/Admin/Settings.php:146
 msgid "Default: 30"
@@ -201,8 +201,8 @@ msgid ""
 "prepare. 2 hides any slot less than two hours away."
 msgstr ""
 "El aviso mínimo antes del primer horario reservable, para que el personal "
-"tenga tiempo de prepararse. 2 esconde cualquier espacio a menos de dos horas"
-" de distancia."
+"tenga tiempo de prepararse. 2 esconde cualquier espacio a menos de dos horas "
+"de distancia."
 
 #: src/Admin/Settings.php:162
 msgid "Default: 2"
@@ -448,6 +448,12 @@ msgstr "Cuando"
 msgid "Main store"
 msgstr "Tienda principal"
 
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:471
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
+
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"
 
@@ -467,8 +473,8 @@ msgstr "Tienda principal"
 #~ msgstr "https://plogins.com/"
 
 #~ msgid ""
-#~ "Pickup - Local Pickup Scheduling for WooCommerce requires WooCommerce to be "
-#~ "active."
+#~ "Pickup - Local Pickup Scheduling for WooCommerce requires WooCommerce to "
+#~ "be active."
 #~ msgstr ""
 #~ "Recogida: la programación de recogida local para WooCommerce requiere que "
 #~ "WooCommerce esté activo."
