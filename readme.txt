@@ -55,6 +55,8 @@ Source code and bug reports: [github.com/wppoland/prenejo](https://github.com/wp
 * Ships with a POT file for translation and removes its settings on uninstall.
 * Declares HPOS compatibility. Needs the classic checkout: declared incompatible with the Cart and Checkout blocks.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Prenejo Pro ==
 
 Prenejo Pro is a separate paid plugin that extends Prenejo.
